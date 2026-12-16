@@ -3,6 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=500&color=FF4655&center=true&vCenter=true&width=1100&height=130&lines=VALORANT+SKIN+CHANGER+2026;ALL+SKINS+%7C+KNIVES+%7C+AGENTS;LOOK+LEGENDARY" alt="Valorant Skin Changer 2026" />
 
 <br/>
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/7b6ccbc8-794e-40a1-9c6a-63e6f949965a" />
 
 <img src="https://img.shields.io/badge/Status-UNDETECTED-FF4655?style=for-the-badge&labelColor=1A1A1A" />
 <img src="https://img.shields.io/badge/Version-v2.0--2026-1A1A1A?style=for-the-badge&labelColor=FF4655" />
